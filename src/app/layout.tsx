@@ -29,6 +29,12 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <div
+          id="eungsuk-badge"
+          className="fixed top-1.5 left-1/2 -translate-x-1/2 z-[2147483647] pointer-events-none rounded-full bg-black/55 px-3 py-1.5 text-[13px] font-bold leading-none tracking-wider text-white whitespace-nowrap"
+        >
+          응석쌤
+        </div>
         {children}
         <Script src="https://ssamzip.vercel.app/views.js" data-key="vibecode-studio-tau" strategy="afterInteractive" />
       </body>
